@@ -15,29 +15,29 @@ from torch.nn.utils.rnn import pack_padded_sequence, pad_packed_sequence
 from torch.utils.data import DataLoader
 from tqdm import tqdm
 
-from harmonic_inference.data.chord import (
+from scripts.harmonic_inference.data.chord import (
     Chord,
     get_chord_pitches_target_vector_length,
     get_chord_pitches_vector_length,
 )
-from harmonic_inference.data.data_types import (
+from scripts.harmonic_inference.data.data_types import (
     MAJOR_MINOR_REDUCTION,
     TRIAD_REDUCTION,
     ChordType,
     PitchType,
 )
-from harmonic_inference.data.datasets import ChordPitchesDataset
-from harmonic_inference.data.note import Note
-from harmonic_inference.data.piece import Piece, ScorePiece, get_score_piece_from_dict, get_windows
-from harmonic_inference.data.vector_decoding import get_relative_pitch_index
-from harmonic_inference.utils.harmonic_constants import (
+from scripts.harmonic_inference.data.datasets import ChordPitchesDataset
+from scripts.harmonic_inference.data.note import Note
+from scripts.harmonic_inference.data.piece import Piece, ScorePiece, get_score_piece_from_dict, get_windows
+from scripts.harmonic_inference.data.vector_decoding import get_relative_pitch_index
+from scripts.harmonic_inference.utils.harmonic_constants import (
     CHORD_PITCHES,
     MAX_CHORD_PITCH_INTERVAL_TPC,
     NUM_PITCHES,
     NUM_RELATIVE_PITCHES,
     TPC_C,
 )
-from harmonic_inference.utils.harmonic_utils import absolute_to_relative, get_chord_inversion_count
+from scripts.harmonic_inference.utils.harmonic_utils import absolute_to_relative, get_chord_inversion_count
 
 
 class ChordPitchesModel(pl.LightningModule, ABC):

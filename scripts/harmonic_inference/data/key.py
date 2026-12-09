@@ -6,13 +6,13 @@ from typing import Dict
 import numpy as np
 import pandas as pd
 
-from harmonic_inference.data.data_types import KeyMode, PitchType
-from harmonic_inference.utils.harmonic_constants import (
+from scripts.harmonic_inference.data.data_types import KeyMode, PitchType
+from scripts.harmonic_inference.utils.harmonic_constants import (
     MAX_KEY_CHANGE_INTERVAL_TPC,
     MIN_KEY_CHANGE_INTERVAL_TPC,
     NUM_PITCHES,
 )
-from harmonic_inference.utils.harmonic_utils import (
+from scripts.harmonic_inference.utils.harmonic_utils import (
     absolute_to_relative,
     decode_relative_keys,
     get_interval_from_scale_degree,

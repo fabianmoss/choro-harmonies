@@ -10,16 +10,16 @@ from typing import List, Union
 import torch
 from tqdm import tqdm
 
-import harmonic_inference.utils.eval_utils as eu
-from harmonic_inference.data.piece import Piece
-from harmonic_inference.models.joint_model import (
+import scripts.harmonic_inference.utils.eval_utils as eu
+from scripts.harmonic_inference.data.piece import Piece
+from scripts.harmonic_inference.models.joint_model import (
     MODEL_CLASSES,
     HarmonicInferenceModel,
     add_joint_model_args,
     from_args,
 )
-from harmonic_inference.utils.data_utils import load_models_from_argparse, load_pieces
-from harmonic_inference.utils.forces import (
+from scripts.harmonic_inference.utils.data_utils import load_models_from_argparse, load_pieces
+from scripts.harmonic_inference.utils.forces import (
     extract_forces_from_musescore,
     find_forces_musescore_file_for_piece,
 )

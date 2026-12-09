@@ -11,10 +11,10 @@ from torch.nn.utils.rnn import pack_padded_sequence, pad_packed_sequence
 from torch.utils.data import DataLoader
 from tqdm import tqdm
 
-from harmonic_inference.data.chord import get_chord_vector_length
-from harmonic_inference.data.data_types import ChordType, PitchType
-from harmonic_inference.data.datasets import KeyTransitionDataset
-from harmonic_inference.data.key import get_key_change_vector_length
+from scripts.harmonic_inference.data.chord import get_chord_vector_length
+from scripts.harmonic_inference.data.data_types import ChordType, PitchType
+from scripts.harmonic_inference.data.datasets import KeyTransitionDataset
+from scripts.harmonic_inference.data.key import get_key_change_vector_length
 
 
 class KeyTransitionModel(pl.LightningModule, ABC):

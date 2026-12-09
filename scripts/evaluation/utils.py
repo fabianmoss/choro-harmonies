@@ -9,8 +9,8 @@ from librosa import cqt, stft, vqt
 from librosa.feature import melspectrogram
 from scipy.signal import medfilt
 
-from chord_eval.scripts.constants import CHORD_PITCHES, NUM_PITCHES, TPC_C
-from chord_eval.scripts.data_types import ChordType, PitchType
+from scripts.evaluation.constants import CHORD_PITCHES, NUM_PITCHES, TPC_C
+from scripts.evaluation.data_types import ChordType, PitchType
 
 
 def create_chord(

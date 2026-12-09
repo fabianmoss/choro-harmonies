@@ -4,16 +4,16 @@ from typing import Dict, List, Tuple, Union
 
 import numpy as np
 
-from harmonic_inference.data.chord import (
+from scripts.harmonic_inference.data.chord import (
     CHORD_VECTOR_NO_PITCHES_LENGTH,
     Chord,
     get_chord_pitches_vector_length,
     get_chord_vector_length,
 )
-from harmonic_inference.data.data_types import ChordType, KeyMode, PitchType
-from harmonic_inference.data.key import Key, get_key_change_vector_length
-from harmonic_inference.data.note import Note, get_note_vector_length
-from harmonic_inference.utils.harmonic_constants import (
+from scripts.harmonic_inference.data.data_types import ChordType, KeyMode, PitchType
+from scripts.harmonic_inference.data.key import Key, get_key_change_vector_length
+from scripts.harmonic_inference.data.note import Note, get_note_vector_length
+from scripts.harmonic_inference.utils.harmonic_constants import (
     MAX_CHORD_PITCH_INTERVAL_TPC,
     MAX_RELATIVE_TPC,
     MIN_KEY_CHANGE_INTERVAL_TPC,
@@ -22,7 +22,7 @@ from harmonic_inference.utils.harmonic_constants import (
     NUM_RELATIVE_PITCHES,
     RELATIVE_TPC_EXTRA,
 )
-from harmonic_inference.utils.harmonic_utils import (
+from scripts.harmonic_inference.utils.harmonic_utils import (
     absolute_to_relative,
     get_chord_from_one_hot_index,
     get_chord_one_hot_index,

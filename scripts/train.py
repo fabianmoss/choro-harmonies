@@ -12,18 +12,18 @@ from pytorch_lightning.callbacks import EarlyStopping, LearningRateMonitor
 from pytorch_lightning.profiler import AdvancedProfiler
 from torch.utils.data import DataLoader
 
-import harmonic_inference.data.datasets as ds
-import harmonic_inference.models.chord_classifier_models as ccm
-import harmonic_inference.models.chord_pitches_models as cpm
-import harmonic_inference.models.chord_sequence_models as csm
-import harmonic_inference.models.chord_transition_models as ctm
-import harmonic_inference.models.initial_chord_models as icm
-import harmonic_inference.models.key_post_processor_models as kppm
-import harmonic_inference.models.key_sequence_models as ksm
-import harmonic_inference.models.key_transition_models as ktm
-from harmonic_inference.data.data_types import PieceType, PitchType
-from harmonic_inference.models.joint_model import MODEL_CLASSES
-from harmonic_inference.utils.data_utils import load_kwargs_from_json, load_pieces
+import scripts.harmonic_inference.data.datasets as ds
+import scripts.harmonic_inference.models.chord_classifier_models as ccm
+import scripts.harmonic_inference.models.chord_pitches_models as cpm
+import scripts.harmonic_inference.models.chord_sequence_models as csm
+import scripts.harmonic_inference.models.chord_transition_models as ctm
+import scripts.harmonic_inference.models.initial_chord_models as icm
+import scripts.harmonic_inference.models.key_post_processor_models as kppm
+import scripts.harmonic_inference.models.key_sequence_models as ksm
+import scripts.harmonic_inference.models.key_transition_models as ktm
+from scripts.harmonic_inference.data.data_types import PieceType, PitchType
+from scripts.harmonic_inference.models.joint_model import MODEL_CLASSES
+from scripts.harmonic_inference.utils.data_utils import load_kwargs_from_json, load_pieces
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(

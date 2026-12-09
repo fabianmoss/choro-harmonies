@@ -5,8 +5,8 @@ import logging
 from tqdm import tqdm
 import pandas as pd
 
-import harmonic_inference.utils.corpus_utils as cu
-from harmonic_inference.data.corpus_reading import read_dump, load_clean_corpus_dfs
+import scripts.harmonic_inference.utils.corpus_utils as cu
+from scripts.harmonic_inference.data.corpus_reading import read_dump, load_clean_corpus_dfs
 
 TSV_BASE = Path('corpus_data')
 FILES_TSV = TSV_BASE / 'files.tsv'

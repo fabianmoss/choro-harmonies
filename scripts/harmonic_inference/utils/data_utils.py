@@ -11,17 +11,17 @@ from typing import Any, Dict, List, Union
 from music21.converter import parse
 from tqdm import tqdm
 
-import harmonic_inference.models.initial_chord_models as icm
-from harmonic_inference.data.corpus_reading import load_clean_corpus_dfs
-from harmonic_inference.data.data_types import ChordType, PitchType
-from harmonic_inference.data.piece import (
+import scripts.harmonic_inference.models.initial_chord_models as icm
+from scripts.harmonic_inference.data.corpus_reading import load_clean_corpus_dfs
+from scripts.harmonic_inference.data.data_types import ChordType, PitchType
+from scripts.harmonic_inference.data.piece import (
     Piece,
     get_measures_df_from_music21_score,
     get_score_piece_from_data_frames,
     get_score_piece_from_dict,
     get_score_piece_from_music_xml,
 )
-from harmonic_inference.models.joint_model import MODEL_CLASSES
+from scripts.harmonic_inference.models.joint_model import MODEL_CLASSES
 
 
 def load_kwargs_from_json(json_path: Union[Path, str, None]) -> Dict[str, Any]:

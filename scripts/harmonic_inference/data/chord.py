@@ -7,11 +7,11 @@ from typing import DefaultDict, Dict, Iterable, Tuple, Union
 import numpy as np
 import pandas as pd
 
-from harmonic_inference.data.corpus_constants import CHORD_ONSET_BEAT, MEASURE_OFFSET
-from harmonic_inference.data.data_types import NO_REDUCTION, ChordType, KeyMode, PitchType
-from harmonic_inference.data.key import Key
-from harmonic_inference.data.note import get_note_vector_length
-from harmonic_inference.utils.harmonic_constants import (
+from scripts.harmonic_inference.data.corpus_constants import CHORD_ONSET_BEAT, MEASURE_OFFSET
+from scripts.harmonic_inference.data.data_types import NO_REDUCTION, ChordType, KeyMode, PitchType
+from scripts.harmonic_inference.data.key import Key
+from scripts.harmonic_inference.data.note import get_note_vector_length
+from scripts.harmonic_inference.utils.harmonic_constants import (
     CHORD_PITCHES,
     DIATONIC_CHORDS,
     MAX_CHORD_PITCH_INTERVAL_TPC,
@@ -20,7 +20,7 @@ from harmonic_inference.utils.harmonic_constants import (
     TPC_C,
     C,
 )
-from harmonic_inference.utils.harmonic_utils import (
+from scripts.harmonic_inference.utils.harmonic_utils import (
     absolute_to_relative,
     get_bass_note,
     get_chord_inversion,
@@ -36,7 +36,7 @@ from harmonic_inference.utils.harmonic_utils import (
     tpc_interval_to_midi_interval,
     transpose_pitch,
 )
-from harmonic_inference.utils.rhythmic_utils import get_metrical_level, get_metrical_level_lengths
+from scripts.harmonic_inference.utils.rhythmic_utils import get_metrical_level, get_metrical_level_lengths
 
 
 class Chord:

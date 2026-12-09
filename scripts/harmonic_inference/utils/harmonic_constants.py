@@ -1,5 +1,5 @@
 """Pithc and chord constants."""
-from harmonic_inference.data.data_types import ChordType, KeyMode, PitchType
+from scripts.harmonic_inference.data.data_types import ChordType, KeyMode, PitchType
 
 TPC_NATURAL_PITCHES = 7
 TPC_ACCIDENTALS = 5  # bb, b, natural, #, ##. natural must be in the exact middle

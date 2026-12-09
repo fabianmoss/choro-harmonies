@@ -10,9 +10,9 @@ from typing import Dict, Set, Tuple, Union
 import pandas as pd
 from ms3 import Score
 
-from harmonic_inference.data.data_types import ChordType, KeyMode, PitchType
-from harmonic_inference.data.piece import ScorePiece
-from harmonic_inference.utils.harmonic_utils import (
+from scripts.harmonic_inference.data.data_types import ChordType, KeyMode, PitchType
+from scripts.harmonic_inference.data.piece import ScorePiece
+from scripts.harmonic_inference.utils.harmonic_utils import (
     decode_relative_keys,
     get_chord_inversion,
     get_chord_one_hot_index,

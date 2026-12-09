@@ -13,11 +13,11 @@ from torch.nn.utils.rnn import pack_padded_sequence, pad_packed_sequence
 from torch.utils.data import DataLoader
 from tqdm import tqdm
 
-from harmonic_inference.data.chord import get_chord_vector_length
-from harmonic_inference.data.data_types import ChordType, PieceType, PitchType
-from harmonic_inference.data.datasets import ChordClassificationDataset
-from harmonic_inference.data.note import get_note_vector_length
-from harmonic_inference.utils.harmonic_constants import NUM_PITCHES
+from scripts.harmonic_inference.data.chord import get_chord_vector_length
+from scripts.harmonic_inference.data.data_types import ChordType, PieceType, PitchType
+from scripts.harmonic_inference.data.datasets import ChordClassificationDataset
+from scripts.harmonic_inference.data.note import get_note_vector_length
+from scripts.harmonic_inference.utils.harmonic_constants import NUM_PITCHES
 
 
 class ChordClassifierModel(pl.LightningModule, ABC):

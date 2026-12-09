@@ -9,9 +9,9 @@ from typing import Tuple
 import numpy as np
 from scipy.spatial import distance
 
-from chord_eval.scripts.constants import TRIAD_REDUCTION
-from chord_eval.scripts.data_types import ChordType, PitchType
-from chord_eval.scripts.utils import (
+from scripts.evaluation.constants import TRIAD_REDUCTION
+from scripts.evaluation.data_types import ChordType, PitchType
+from scripts.evaluation.utils import (
     Distance,
     filter_noise,
     find_notes_matching,

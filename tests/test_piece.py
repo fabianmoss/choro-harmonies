@@ -4,11 +4,11 @@ from fractions import Fraction
 import pandas as pd
 import numpy as np
 
-from harmonic_inference.data.data_types import KeyMode, PitchType
-from harmonic_inference.data.piece import Note, Key, Chord, ScorePiece, get_reduction_mask
-import harmonic_inference.utils.harmonic_constants as hc
-import harmonic_inference.utils.rhythmic_utils as ru
-import harmonic_inference.utils.harmonic_utils as hu
+from scripts.harmonic_inference.data.data_types import KeyMode, PitchType
+from scripts.harmonic_inference.data.piece import Note, Key, Chord, ScorePiece, get_reduction_mask
+import scripts.harmonic_inference.utils.harmonic_constants as hc
+import scripts.harmonic_inference.utils.rhythmic_utils as ru
+import scripts.harmonic_inference.utils.harmonic_utils as hu
 
 
 def test_note_from_series():

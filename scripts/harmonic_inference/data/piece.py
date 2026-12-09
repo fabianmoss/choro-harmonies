@@ -11,12 +11,12 @@ import pandas as pd
 from music21.converter import parse
 from tqdm import tqdm
 
-import harmonic_inference.utils.rhythmic_utils as ru
-from harmonic_inference.data.chord import Chord, get_chord_pitches_vector_length
-from harmonic_inference.data.corpus_constants import MEASURE_OFFSET
-from harmonic_inference.data.data_types import NO_REDUCTION, ChordType, PieceType, PitchType
-from harmonic_inference.data.key import Key
-from harmonic_inference.data.note import Note
+import scripts.harmonic_inference.utils.rhythmic_utils as ru
+from scripts.harmonic_inference.data.chord import Chord, get_chord_pitches_vector_length
+from scripts.harmonic_inference.data.corpus_constants import MEASURE_OFFSET
+from scripts.harmonic_inference.data.data_types import NO_REDUCTION, ChordType, PieceType, PitchType
+from scripts.harmonic_inference.data.key import Key
+from scripts.harmonic_inference.data.note import Note
 
 
 def get_windows(
