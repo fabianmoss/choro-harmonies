@@ -302,12 +302,12 @@ def main():
         help="Roman-degree convention in lowercase minor keys: natural or major-referenced (default).",
     )
     parser.add_argument(
-        "--originals-dir", type=Path, default=Path("chord_eval/originals"),
+        "--originals-dir", type=Path, default=Path("eval/originals"),
         help="Path to the dir containing ground-truth CSVs",
     )
     parser.add_argument(
         "--automatic-dir", type=Path, required=True,
-        help="path to the model predictions dir, e.g., chord_eval/predictions/beat-best"
+        help="path to the model predictions dir, e.g., eval/predictions/beat-best"
     )
     parser.add_argument(
         "--output-dir", type=Path, default=None,

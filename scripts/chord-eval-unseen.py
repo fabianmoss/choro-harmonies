@@ -35,13 +35,13 @@ def main():
     parser.add_argument(
         "--originals-dir",
         type=Path,
-        default=Path("chord_eval/originals"),
+        default=Path("eval/originals"),
     )
     parser.add_argument(
         "--automatic-dir",
         type=Path,
         required=True,
-        help="Path to the model predictions dir, e.g., chord_eval/predictions/ft1",
+        help="Path to the model predictions dir, e.g., eval/predictions/ft1",
     )
     parser.add_argument(
         "--output-dir",

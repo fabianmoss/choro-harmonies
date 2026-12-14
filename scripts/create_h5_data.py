@@ -9,9 +9,9 @@ from pathlib import Path
 
 import numpy as np
 
-import scripts.harmonic_inference.data.datasets as ds
-from scripts.harmonic_inference.data.corpus_reading import load_clean_corpus_dfs
-from scripts.harmonic_inference.data.data_types import MAJOR_MINOR_REDUCTION, TRIAD_REDUCTION
+import harmonic_inference.data.datasets as ds
+from harmonic_inference.data.corpus_reading import load_clean_corpus_dfs
+from harmonic_inference.data.data_types import MAJOR_MINOR_REDUCTION, TRIAD_REDUCTION
 
 SPLITS = ["train", "valid", "test"]
     
@@ -51,7 +51,7 @@ if __name__ == "__main__":
         "-o",
         "--output",
         type=Path,
-        default=Path("h5_data"),
+        default=Path("data/h5_data"),
         help="The directory to save the created h5 data into.",
     )
 

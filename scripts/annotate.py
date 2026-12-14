@@ -298,7 +298,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--checkpoint",
         type=str,
-        default="checkpoints",
+        default="models/finetuned",
         help="The directory containing checkpoints for each type of model.",
     )
 
@@ -307,7 +307,7 @@ if __name__ == "__main__":
             continue
 
         DEFAULT_PATH = os.path.join(
-            "`--checkpoint`", model, "lightning_logs", "version_*", "checkpoints", "*.ckpt"
+            "`--checkpoint`", model, "lightning_logs", "version_*", "models/finetuned", "*.ckpt"
         )
         parser.add_argument(
             f"--{model}",
