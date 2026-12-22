@@ -42,33 +42,6 @@ import pandas as pd
 from evaluation.data_types import ChordType
 from evaluation.metric import get_distance
 
-
-# ============================================================
-# FILE PATHS
-# ============================================================
-
-# def resolve_base_dir(repo_dir=None):
-#     """Locate choro_model_ft from an explicit path, cwd, or script location."""
-#     if repo_dir is not None:
-#         candidates = [Path(repo_dir).expanduser().resolve()]
-#     else:
-#         candidates = []
-#         for location in (Path.cwd(), Path(__file__).resolve().parent):
-#             candidates.extend([location, *location.parents])
-
-#     for candidate in candidates:
-#         for base in (candidate / "choro_model_ft", candidate):
-#             if ((base / "chords").is_dir()
-#                     and (base / "chords_from_model_output").is_dir()):
-#                 return base
-
-#     raise FileNotFoundError(
-#         "Could not locate choro_model_ft/chords and "
-#         "choro_model_ft/chords_from_model_output. Run from the "
-#         "choro_harmonies repository or pass --repo-dir /path/to/choro_harmonies."
-#     )
-
-
 def find_file_pairs(original_dir, automatic_dir):
     """Match example.csv to clean_example_chords.csv; ignore missing outputs."""
     pairs = []
@@ -320,7 +293,7 @@ def main():
     ORIGINAL_DIR = args.originals_dir.resolve()
     AUTOMATIC_DIR = args.automatic_dir.resolve()
     OUTPUT_DIR = (
-        args.output_dir or AUTOMATIC_DIR.parent.parent / "results" / f"dist-{AUTOMATIC_DIR.name}"
+        args.output_dir or AUTOMATIC_DIR.parent.parent / "eval-results" / f"dist-{AUTOMATIC_DIR.name}"
     ).resolve()
     file_pairs = find_file_pairs(ORIGINAL_DIR, AUTOMATIC_DIR)
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
