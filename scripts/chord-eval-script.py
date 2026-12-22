@@ -39,8 +39,8 @@ from pathlib import Path
 
 import pandas as pd
 
-from scripts.evaluation.data_types import ChordType
-from scripts.evaluation.metric import get_distance
+from evaluation.data_types import ChordType
+from evaluation.metric import get_distance
 
 
 # ============================================================

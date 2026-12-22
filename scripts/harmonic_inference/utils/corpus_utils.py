@@ -7,7 +7,7 @@ from typing import List, Tuple
 import numpy as np
 import pandas as pd
 
-from scripts.harmonic_inference.data.corpus_constants import (
+from harmonic_inference.data.corpus_constants import (
     CHORD_ONSET_BEAT,
     MEASURE_OFFSET,
     NOTE_ONSET_BEAT,

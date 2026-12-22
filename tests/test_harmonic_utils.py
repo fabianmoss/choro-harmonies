@@ -4,9 +4,9 @@ import itertools
 import pandas as pd
 import pytest
 
-import scripts.harmonic_inference.utils.harmonic_constants as hc
-import scripts.harmonic_inference.utils.harmonic_utils as hu
-from scripts.harmonic_inference.data.data_types import ChordType, KeyMode, PitchType
+import harmonic_inference.utils.harmonic_constants as hc
+import harmonic_inference.utils.harmonic_utils as hu
+from harmonic_inference.data.data_types import ChordType, KeyMode, PitchType
 
 
 def test_get_accidental_adjustment():

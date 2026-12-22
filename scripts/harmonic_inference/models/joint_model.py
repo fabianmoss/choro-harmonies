@@ -14,21 +14,21 @@ import torch
 from torch.utils.data.dataloader import DataLoader
 from tqdm import tqdm
 
-import scripts.harmonic_inference.data.datasets as ds
-import scripts.harmonic_inference.models.chord_classifier_models as ccm
-import scripts.harmonic_inference.models.chord_pitches_models as cpm
-import scripts.harmonic_inference.models.chord_sequence_models as csm
-import scripts.harmonic_inference.models.chord_transition_models as ctm
-import scripts.harmonic_inference.models.initial_chord_models as icm
-import scripts.harmonic_inference.models.key_post_processor_models as kppm
-import scripts.harmonic_inference.models.key_sequence_models as ksm
-import scripts.harmonic_inference.models.key_transition_models as ktm
-import scripts.harmonic_inference.utils.harmonic_constants as hc
-import scripts.harmonic_inference.utils.harmonic_utils as hu
-from scripts.harmonic_inference.data.chord import get_chord_vector_length
-from scripts.harmonic_inference.data.data_types import ChordType, KeyMode, PitchType
-from scripts.harmonic_inference.data.piece import Piece, get_range_start
-from scripts.harmonic_inference.utils.beam_search_utils import Beam, HashedBeam, State
+import harmonic_inference.data.datasets as ds
+import harmonic_inference.models.chord_classifier_models as ccm
+import harmonic_inference.models.chord_pitches_models as cpm
+import harmonic_inference.models.chord_sequence_models as csm
+import harmonic_inference.models.chord_transition_models as ctm
+import harmonic_inference.models.initial_chord_models as icm
+import harmonic_inference.models.key_post_processor_models as kppm
+import harmonic_inference.models.key_sequence_models as ksm
+import harmonic_inference.models.key_transition_models as ktm
+import harmonic_inference.utils.harmonic_constants as hc
+import harmonic_inference.utils.harmonic_utils as hu
+from harmonic_inference.data.chord import get_chord_vector_length
+from harmonic_inference.data.data_types import ChordType, KeyMode, PitchType
+from harmonic_inference.data.piece import Piece, get_range_start
+from harmonic_inference.utils.beam_search_utils import Beam, HashedBeam, State
 
 MODEL_CLASSES = {
     "ccm": [ccm.SimpleChordClassifier, ccm.MultiTargetChordClassifier],

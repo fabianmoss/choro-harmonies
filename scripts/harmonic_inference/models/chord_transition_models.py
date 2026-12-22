@@ -11,9 +11,9 @@ from torch.nn.utils.rnn import pack_padded_sequence, pad_packed_sequence
 from torch.utils.data import DataLoader
 from tqdm import tqdm
 
-from scripts.harmonic_inference.data.data_types import PieceType, PitchType
-from scripts.harmonic_inference.data.datasets import ChordTransitionDataset
-from scripts.harmonic_inference.data.note import get_note_vector_length
+from harmonic_inference.data.data_types import PieceType, PitchType
+from harmonic_inference.data.datasets import ChordTransitionDataset
+from harmonic_inference.data.note import get_note_vector_length
 
 
 class ChordTransitionModel(pl.LightningModule, ABC):

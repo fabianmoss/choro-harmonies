@@ -6,13 +6,13 @@ from typing import Dict, Iterator, List, Tuple, Union
 
 import numpy as np
 
-import scripts.harmonic_inference.utils.harmonic_constants as hc
-import scripts.harmonic_inference.utils.harmonic_utils as hu
-from scripts.harmonic_inference.data.chord import Chord
-from scripts.harmonic_inference.data.data_types import ChordType, PitchType
-from scripts.harmonic_inference.data.key import Key, get_key_change_vector_length
-from scripts.harmonic_inference.data.piece import ScorePiece, get_range_start
-from scripts.harmonic_inference.data.vector_decoding import reduce_chord_one_hots
+import harmonic_inference.utils.harmonic_constants as hc
+import harmonic_inference.utils.harmonic_utils as hu
+from harmonic_inference.data.chord import Chord
+from harmonic_inference.data.data_types import ChordType, PitchType
+from harmonic_inference.data.key import Key, get_key_change_vector_length
+from harmonic_inference.data.piece import ScorePiece, get_range_start
+from harmonic_inference.data.vector_decoding import reduce_chord_one_hots
 
 
 class State:

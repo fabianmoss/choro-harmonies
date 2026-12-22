@@ -7,8 +7,8 @@ import numpy as np
 import pandas as pd
 from ms3 import changes2list
 
-import scripts.harmonic_inference.utils.harmonic_constants as hc
-from scripts.harmonic_inference.data.data_types import NO_REDUCTION, ChordType, KeyMode, PitchType
+import harmonic_inference.utils.harmonic_constants as hc
+from harmonic_inference.data.data_types import NO_REDUCTION, ChordType, KeyMode, PitchType
 
 
 def get_chord_label_list(

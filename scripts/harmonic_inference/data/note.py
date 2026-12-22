@@ -8,15 +8,15 @@ import music21
 import numpy as np
 import pandas as pd
 
-from scripts.harmonic_inference.data.corpus_constants import MEASURE_OFFSET, NOTE_ONSET_BEAT
-from scripts.harmonic_inference.data.data_types import PitchType
-from scripts.harmonic_inference.utils.harmonic_constants import NUM_PITCHES, NUM_RELATIVE_PITCHES, TPC_C
-from scripts.harmonic_inference.utils.harmonic_utils import (
+from harmonic_inference.data.corpus_constants import MEASURE_OFFSET, NOTE_ONSET_BEAT
+from harmonic_inference.data.data_types import PitchType
+from harmonic_inference.utils.harmonic_constants import NUM_PITCHES, NUM_RELATIVE_PITCHES, TPC_C
+from harmonic_inference.utils.harmonic_utils import (
     absolute_to_relative,
     get_pitch_from_string,
     get_pitch_string,
 )
-from scripts.harmonic_inference.utils.rhythmic_utils import (
+from harmonic_inference.utils.rhythmic_utils import (
     get_metrical_level,
     get_metrical_level_lengths,
     get_rhythmic_info_as_proportion_of_range,

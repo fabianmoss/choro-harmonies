@@ -10,16 +10,16 @@ import pandas as pd
 from torch.utils.data import Dataset
 from tqdm import tqdm
 
-from scripts.harmonic_inference.data.data_types import ChordType, PitchType
-from scripts.harmonic_inference.data.key import get_key_change_vector_length
-from scripts.harmonic_inference.data.piece import (
+from harmonic_inference.data.data_types import ChordType, PitchType
+from harmonic_inference.data.key import get_key_change_vector_length
+from harmonic_inference.data.piece import (
     Piece,
     ScorePiece,
     get_score_piece_from_data_frames,
     get_score_piece_from_dict,
     get_score_piece_from_music_xml,
 )
-from scripts.harmonic_inference.data.vector_decoding import (
+from harmonic_inference.data.vector_decoding import (
     is_chord_tone,
     is_in_chord,
     reduce_chord_one_hots,
@@ -29,8 +29,8 @@ from scripts.harmonic_inference.data.vector_decoding import (
     transpose_note_vector,
     update_chord_vector_info,
 )
-from scripts.harmonic_inference.utils.harmonic_constants import NUM_PITCHES
-from scripts.harmonic_inference.utils.harmonic_utils import (
+from harmonic_inference.utils.harmonic_constants import NUM_PITCHES
+from harmonic_inference.utils.harmonic_utils import (
     get_bass_note,
     get_chord_from_one_hot_index,
     get_chord_inversion_count,

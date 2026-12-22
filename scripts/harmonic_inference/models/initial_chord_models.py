@@ -6,10 +6,10 @@ from typing import Dict, List, Union
 
 import numpy as np
 
-from scripts.harmonic_inference.data.chord import Chord, get_chord_vector_length
-from scripts.harmonic_inference.data.data_types import NO_REDUCTION, ChordType, KeyMode
-from scripts.harmonic_inference.data.piece import Piece
-from scripts.harmonic_inference.utils.harmonic_utils import (
+from harmonic_inference.data.chord import Chord, get_chord_vector_length
+from harmonic_inference.data.data_types import NO_REDUCTION, ChordType, KeyMode
+from harmonic_inference.data.piece import Piece
+from harmonic_inference.utils.harmonic_utils import (
     get_chord_from_one_hot_index,
     get_chord_label_list,
     get_chord_one_hot_index,

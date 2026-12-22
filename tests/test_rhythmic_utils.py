@@ -4,7 +4,7 @@ import math
 
 import pandas as pd
 
-import scripts.harmonic_inference.utils.rhythmic_utils as ru
+import harmonic_inference.utils.rhythmic_utils as ru
 
 
 def test_get_range_length():

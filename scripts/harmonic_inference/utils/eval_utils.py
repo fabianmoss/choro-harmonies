@@ -8,12 +8,12 @@ from typing import Dict, List, Tuple, Union
 import numpy as np
 import pandas as pd
 
-import scripts.harmonic_inference.utils.harmonic_constants as hc
-import scripts.harmonic_inference.utils.harmonic_utils as hu
-from scripts.harmonic_inference.data.chord import Chord
-from scripts.harmonic_inference.data.data_types import TRIAD_REDUCTION, ChordType, KeyMode, PitchType
-from scripts.harmonic_inference.data.piece import Piece
-from scripts.harmonic_inference.models.joint_model import State
+import harmonic_inference.utils.harmonic_constants as hc
+import harmonic_inference.utils.harmonic_utils as hu
+from harmonic_inference.data.chord import Chord
+from harmonic_inference.data.data_types import TRIAD_REDUCTION, ChordType, KeyMode, PitchType
+from harmonic_inference.data.piece import Piece
+from harmonic_inference.models.joint_model import State
 
 
 def log_results_df_eval(results_df: pd.DataFrame):

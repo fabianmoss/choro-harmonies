@@ -7,8 +7,8 @@ from typing import Dict, Iterable, Union
 import pandas as pd
 from tqdm import tqdm
 
-import scripts.harmonic_inference.utils.corpus_utils as cu
-from scripts.harmonic_inference.data.corpus_constants import (
+import harmonic_inference.utils.corpus_utils as cu
+from harmonic_inference.data.corpus_constants import (
     CHORD_ONSET_BEAT,
     CONVERTERS,
     DTYPES,

@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 import seaborn as sns
 
-from scripts.evaluation.metric import get_distance
+from evaluation.metric import get_distance
 
 PITCH_TO_STRING = {
     0: "C",

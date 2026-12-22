@@ -10,16 +10,16 @@ from typing import List, Union
 import torch
 from tqdm import tqdm
 
-import scripts.harmonic_inference.utils.eval_utils as eu
-from scripts.harmonic_inference.data.piece import Piece
-from scripts.harmonic_inference.models.joint_model import (
+import harmonic_inference.utils.eval_utils as eu
+from harmonic_inference.data.piece import Piece
+from harmonic_inference.models.joint_model import (
     MODEL_CLASSES,
     HarmonicInferenceModel,
     add_joint_model_args,
     from_args,
 )
-from scripts.harmonic_inference.utils.data_utils import load_models_from_argparse, load_pieces
-from scripts.harmonic_inference.utils.forces import (
+from harmonic_inference.utils.data_utils import load_models_from_argparse, load_pieces
+from harmonic_inference.utils.forces import (
     extract_forces_from_musescore,
     find_forces_musescore_file_for_piece,
 )
@@ -283,7 +283,7 @@ if __name__ == "__main__":
         "-o",
         "--output",
         type=Path,
-        default="outputs",
+        default="outputs/tsvs",
         help="The directory to write label tsvs and annotated MuseScore3 scores to.",
     )
 
@@ -298,7 +298,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--checkpoint",
         type=str,
-        default="models/finetuned",
+        default="models/pretrained",
         help="The directory containing checkpoints for each type of model.",
     )
 
@@ -307,7 +307,7 @@ if __name__ == "__main__":
             continue
 
         DEFAULT_PATH = os.path.join(
-            "`--checkpoint`", model, "lightning_logs", "version_*", "models/finetuned", "*.ckpt"
+            "`--checkpoint`", model, "lightning_logs", "version_*", "checkpoints", "*.ckpt"
         )
         parser.add_argument(
             f"--{model}",

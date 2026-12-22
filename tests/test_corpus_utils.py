@@ -3,8 +3,8 @@ from fractions import Fraction
 
 import pandas as pd
 
-import scripts.harmonic_inference.utils.corpus_utils as cu
-import scripts.harmonic_inference.utils.rhythmic_utils as ru
+import harmonic_inference.utils.corpus_utils as cu
+import harmonic_inference.utils.rhythmic_utils as ru
 
 
 measures_dicts = [
