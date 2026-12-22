@@ -65,7 +65,7 @@ def main():
     automatic_dir = args.automatic_dir.resolve()
     output_dir = (
         args.output_dir
-        or automatic_dir.parent.parent / "results" / f"dist-unseen-{automatic_dir.name}"
+        or automatic_dir.parent.parent / "eval-results" / f"dist-unseen-{automatic_dir.name}"
     ).resolve()
     output_dir.mkdir(parents=True, exist_ok=True)
 
